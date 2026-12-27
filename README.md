@@ -1,6 +1,7 @@
 
 <p align="center">
-  <img src="images/github-banner.png" width="100%" alt="Pratiksha Tomar GitHub Banner">
+  <img src="![Uploading Blue and White Simple Minimalist Banner.png…]()
+" width="100%" alt="Pratiksha Tomar GitHub Banner">
 </p>
 
 
