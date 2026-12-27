@@ -1,5 +1,8 @@
 # pratiksha-tomar-
 My Professional AI &amp; ML Developer Portfolio
+<p align="center">
+  <img src="images/github-banner.png" width="100%" alt="Pratiksha Tomar GitHub Banner">
+</p>
 # Hi, I'm Pratiksha Tomar 👋
 
 ### AI & ML Undergraduate | Python Developer | Data Analytics Enthusiast
